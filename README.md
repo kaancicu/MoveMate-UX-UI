@@ -7,30 +7,35 @@ neptun: BY55CS
 
 University of Pécs · UX/UI Design & Ergonomy · Homework 01–10
 
-MoveMate is a low-fidelity student arrival assistant. The initial prototype focuses on preparing for a prepaid SIM provider visit in Hungary. It is not a mobile provider, a live eligibility checker, or an official approval service.
+MoveMate is a low-fidelity student arrival assistant focused on preparing for a prepaid SIM provider visit in Hungary. It is not a provider, purchase portal, live eligibility checker or official approval service.
 
-## Working Figma prototype
+## Open the project
 
-- [Figma: editable mobile screens / click-through prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2)
+- [Figma: mobile wireframes and clickable prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2)
+- [Standalone interactive HTML demonstration](prototype/MoveMate_Interactive_Prototype.html)
+- [Final presentation in readable Markdown](presentation/final/Slide_Deck.md)
+- [Presentation speaking notes](presentation/final/Presentation_Script.md)
 - [HW08: actual three-participant feedback](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2)
 - [HW09: design iterations and one-person revised-label retest](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27)
 - [UI guidelines and developer handoff](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-74)
 
-## Course deliverables
+## Weekly coursework
 
-See the [homework/](homework/) directory for weekly README files and evidence notes. Supporting screen exports, interactive HTML demo and editable final deck are being organized for repository upload. Where a link, screenshot, real observation or independent test is not available, it is explicitly marked as pending.
+The [homework/](homework/) directory contains week 01–10 READMEs with design links, evidence and known limitations. Week 01–05 links to original FigJam boards still need to be inserted.
 
-## User research and measured results
+## Research and evidence
 
-- HW2: one student interview (P1), focused on first-arrival friction in obtaining a SIM and finding trustworthy requirements.
-- HW5: label comprehension testing with three participants; initial wording “Official provider information” was unclear to 2/3 participants.
-- HW8: three participants each reported reaching the final screen (3/3); brief feedback was positive. No timings, click traces or objective error counts were gathered.
-- HW9: one participant understood “SIM provider website” to link to the SIM brand/provider website (1/1). This supports the updated label but does not establish a general usability improvement.
+- HW2: one anonymized student interview about first-arrival friction in obtaining a SIM and finding trustworthy requirements.
+- HW5: three-person label comprehension test; initial “Official provider information” unclear to 2/3.
+- HW8: 3/3 participants **reported** reaching the final screen. Feedback was brief and positive; no objective click traces or time logs were collected.
+- HW9: one participant understood “SIM provider website” to link to the SIM brand/provider website (N=1). This is supportive wording evidence, not proof of general usability improvement.
+
+The separate HW4 criterion (3 of 4 correctly understanding required documents and next action without help) was not independently measured.
 
 ## Navigation
 
-Home → Before You Visit → Document Checklist → Next Steps; an incomplete checklist can lead to Missing Document, then back to Checklist. The prototype also provides provider-required and unclear-requirements states. The Figma wireframe uses separate navigation choices; it does not persist interactive checkbox state.
+Home → Before You Visit → Document Checklist → Next Steps, with a Missing Document recovery route. Other branches include Provider Required and Requirements Unclear. Figma is a low-fidelity clickable prototype: it does not persist checkbox state. The HTML demo simulates checklist selections and branches.
 
-## Submission status
+## Submission checklist
 
-Please see [SUBMISSION_STATUS.md](SUBMISSION_STATUS.md) for verified items, limitations, and remaining work. Figma access must be enabled for the instructor before submission.
+See [SUBMISSION_STATUS.md](SUBMISSION_STATUS.md) and [repository issues](https://github.com/kaancicu/MoveMate-UX-UI/issues) for the actual status. The repository is private; the instructor must be granted access separately, as required by the course.
