@@ -15,10 +15,11 @@ Imagine you have just arrived in Hungary and need a prepaid SIM. Find out what t
 
 ## Actual peer-trial report
 
-- **Researcher-reported observation:** “Sorunsuz ilerledi” (“Progressed without problems”).
+- **Researcher-reported observation:** “Sorunsuz ilerledi” (“Progressed without problems”). The participant completed the **normal/main flow**.
 - **What this supports:** The peer's walkthrough was described as smooth by the person observing it.
-- **Not recorded:** Which specific buttons/screens were visited, whether the exceptional state was deliberately attempted, timestamps, completion duration, hesitation or error counts, and the participant's own verbal feedback.
-- **Interpretation:** Positive initial indication about the tested path, but not enough data to evaluate each navigation step or recovery mechanism independently.
+- **Exception path:** The participant did **not** test the Missing Document error/recovery path; only the normal flow was completed.
+- **Not recorded:** The exact button sequence, timestamps, completion duration, hesitation or error counts, and the participant's own verbal feedback.
+- **Interpretation:** Positive indication for the normal path only. This trial provides **no evidence** of successful error recovery.
 
 ## HW07 evidence still missing
 
