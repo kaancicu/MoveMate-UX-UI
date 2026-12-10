@@ -5,12 +5,18 @@ neptun: BY55CS
 
 # HW10 — Evidence-based final presentation
 
-[Prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2) · [HW08 results](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2) · [HW09 iteration log](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27)
+[Main Figma prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2) · [HW08 evidence](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2) · [HW09 iteration log](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27)
 
-A 10-slide editable deck is prepared in the local delivery package. **The PPTX binary is not yet attached to this GitHub repository.**
+## Presentation files
 
-The presentation covers problem, interview, persona/journey, selected design direction, HW5 label study, clickable prototype, HW8 results (3/3 self-reported completion), HW9 retest (1/1 expected meaning), and limitations.
+- [Complete 10-section presentation content (Markdown)](../../presentation/final/Slide_Deck.md)
+- [5–10-minute presentation script](../../presentation/final/Presentation_Script.md)
+- **Updated PPTX file:** created locally, not yet committed as a binary file.
 
-The four-person HW4 criterion was not independently verified. An HW7-specific observed peer test remains pending.
+## Content
 
-Before submission, check sharing permissions and rehearse a 5–10-minute delivery.
+Problem → one student interview → persona/journey → guided checklist → HW5 label findings → interactive demo → HW8 (3/3 self-reported completion) → HW9 (1/1 expected meaning of revised label) → limitations.
+
+The four-person HW4 task-success criterion was not independently measured and distinct HW7 peer observations are still needed.
+
+Before final submission, check instructor access and test all external links.
