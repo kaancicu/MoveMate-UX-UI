@@ -14,9 +14,9 @@
 ## Outstanding or awaiting verification
 
 1. Original FigJam URLs for HW01–HW05: **all added and checked using the connected Figma account**. Instructor access from another account remains to be verified under issue #3.
-2. A distinct HW07 peer walkthrough and three observational notes: [issue #2](https://github.com/kaancicu/MoveMate-UX-UI/issues/2).
+2. HW07: three friends reportedly progressed without problems, and the owner separately confirmed the Missing Document recovery route. Detailed per-person observational notes remain missing: [issue #2](https://github.com/kaancicu/MoveMate-UX-UI/issues/2).
 3. Confirm teacher access to Figma, the private repository and final delivery: [issue #3](https://github.com/kaancicu/MoveMate-UX-UI/issues/3).
-4. Binary PPTX + evidence PNG/SVG files are **not uploaded**; files are available in the local delivery package: [issue #4](https://github.com/kaancicu/MoveMate-UX-UI/issues/4).
+4. The verified 10-slide updated PPTX is available as a chat download but **not yet uploaded to GitHub**. Evidence PNG/SVG files also remain uncommitted. Upload the slide deck to `presentation/final/MoveMate_Final_Presentation_Submission.pptx`: [issue #4](https://github.com/kaancicu/MoveMate-UX-UI/issues/4).
 5. GitHub Projects board Todo → In Progress → Done is not yet created: [issue #5](https://github.com/kaancicu/MoveMate-UX-UI/issues/5).
 6. HW08 participant consent record, if needed, has not been supplied.
 7. Preplanned HW04 3-of-4 task-success criterion remains unmeasured.
