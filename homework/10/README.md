@@ -11,7 +11,7 @@ neptun: BY55CS
 
 - [Complete 10-section presentation content (Markdown)](../../presentation/final/Slide_Deck.md)
 - [5–10-minute presentation script](../../presentation/final/Presentation_Script.md)
-- **Updated 10-slide PPTX file:** prepared and verified as a downloadable conversation attachment; **not yet uploaded as a binary file to GitHub**. Download the file from the chat and upload it to `presentation/final/MoveMate_Final_Presentation_Submission.pptx`.
+- **Updated 10-slide PowerPoint:** [MoveMate_Final_Presentation_Submission.pptx](../../presentation/final/MoveMate_Final_Presentation_Submission.pptx), uploaded to GitHub and verified (93,565 bytes).
 
 ## Content
 
