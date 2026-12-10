@@ -13,7 +13,7 @@
 
 ## Outstanding or awaiting verification
 
-1. Original exact FigJam URLs for HW01–HW05: [issue #1](https://github.com/kaancicu/MoveMate-UX-UI/issues/1).
+1. Original FigJam URLs for HW01–HW05: **all added and checked using the connected Figma account**. Instructor access from another account remains to be verified under issue #3.
 2. A distinct HW07 peer walkthrough and three observational notes: [issue #2](https://github.com/kaancicu/MoveMate-UX-UI/issues/2).
 3. Confirm teacher access to Figma, the private repository and final delivery: [issue #3](https://github.com/kaancicu/MoveMate-UX-UI/issues/3).
 4. Binary PPTX + evidence PNG/SVG files are **not uploaded**; files are available in the local delivery package: [issue #4](https://github.com/kaancicu/MoveMate-UX-UI/issues/4).
