@@ -17,7 +17,7 @@
 2. HW07: three friends reportedly progressed without problems, and the owner separately confirmed the Missing Document recovery route. Detailed per-person observational notes remain missing: [issue #2](https://github.com/kaancicu/MoveMate-UX-UI/issues/2).
 3. Confirm teacher access to Figma, the private repository and final delivery: [issue #3](https://github.com/kaancicu/MoveMate-UX-UI/issues/3).
 4. The final 10-slide PPTX is **uploaded and verified** at `presentation/final/MoveMate_Final_Presentation_Submission.pptx`. Evidence PNG/SVG exports remain uncommitted, if required: [issue #4](https://github.com/kaancicu/MoveMate-UX-UI/issues/4).
-5. The user supplied a newly created [GitHub Projects board](https://github.com/users/kaancicu/projects/1/views/1). Column setup and addition of Issues remain **unverified**: [issue #5](https://github.com/kaancicu/MoveMate-UX-UI/issues/5).
+5. The [GitHub Projects board](https://github.com/users/kaancicu/projects/1/views/1) has three confirmed columns (Todo, In Progress, Done) and issue cards #2–#5, verified from the user's screenshot. Issue #5 was closed as completed; manually move its board card to Done if needed: [issue #5](https://github.com/kaancicu/MoveMate-UX-UI/issues/5).
 6. HW08 participant consent record, if needed, has not been supplied.
 7. Preplanned HW04 3-of-4 task-success criterion remains unmeasured.
 
