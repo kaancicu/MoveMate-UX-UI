@@ -13,11 +13,13 @@ MoveMate is a low-fidelity student arrival assistant focused on preparing for a 
 
 - [Figma: mobile wireframes and clickable prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2)
 - [Standalone interactive HTML demonstration](prototype/MoveMate_Interactive_Prototype.html)
+- [Final PowerPoint presentation (10 slides)](presentation/final/MoveMate_Final_Presentation_Submission.pptx)
 - [Final presentation in readable Markdown](presentation/final/Slide_Deck.md)
 - [Presentation speaking notes](presentation/final/Presentation_Script.md)
 - [HW08: actual three-participant feedback](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2)
 - [HW09: design iterations and one-person revised-label retest](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27)
 - [UI guidelines and developer handoff](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-74)
+- [GitHub Projects task board](https://github.com/users/kaancicu/projects/1/views/1)
 
 ## Weekly coursework
 
@@ -38,4 +40,4 @@ Home → Before You Visit → Document Checklist → Next Steps, with a Missing 
 
 ## Submission checklist
 
-See [SUBMISSION_STATUS.md](SUBMISSION_STATUS.md) and [repository issues](https://github.com/kaancicu/MoveMate-UX-UI/issues) for the actual status. The repository is private; the instructor must be granted access separately, as required by the course.
+See [SUBMISSION_STATUS.md](SUBMISSION_STATUS.md) and [repository issues](https://github.com/kaancicu/MoveMate-UX-UI/issues) for the actual status. The repository is public (visibility verified). **Figma sharing permission must still be tested from an unauthenticated or instructor account**; this GitHub visibility setting does not affect Figma permissions.
