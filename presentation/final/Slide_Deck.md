@@ -76,6 +76,7 @@ One retest participant answered that “SIM provider website” should lead to t
 - Native Figma navigation, reusable controls, semantic color tokens and handoff rules.
 - Static Figma wireframe does not compute checkbox state; a separate HTML demo simulates it.
 - Official provider rules may change, and no eligibility or purchase is verified.
+- HW7: three friends were reported to progress without problems; individual navigation observations were not recorded. A separate missing-document recovery navigation check was confirmed by the owner.
 - Stronger evidence needs independent observed task tests with timing and structured notes.
 
 **Demo links:**
