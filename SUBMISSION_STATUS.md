@@ -1,26 +1,30 @@
-# MoveMate — actual submission status
+# MoveMate — verified submission status
 
-**GitHub repository:** PRIVATE.
+**GitHub repository:** PRIVATE. Documentation and task notes are committed.
 
-## Verifiable material
+## Available now
+
 - HW06: editable Figma screen frames.
-- HW07: click-through prototype with error recovery. Independent peer observation notes NOT yet recorded.
-- HW08: 3/3 self-reported completion; short real participant feedback.
-- HW09: three design changes, component variants, semantic color variables and a single-person revised-label retest.
-- HW10: 10-slide PPTX created locally but binary upload to GitHub remains pending.
+- HW07: click-through Figma prototype, with owner-tested error navigation and recovery.
+- HW08: 3/3 self-reported final-screen completion and real brief comments.
+- HW09: three design wording revisions, native Figma button/input variants, semantic color variables, developer handoff and a single-person revised-label retest.
+- HW10: original editable PPTX generated locally; a [complete browser-readable 10-section version](presentation/final/Slide_Deck.md) and [speaking notes](presentation/final/Presentation_Script.md) have been committed.
+- [Standalone HTML prototype](prototype/MoveMate_Interactive_Prototype.html) committed and viewable as source/download.
 
-## Still missing
-1. Exact authentic FigJam share URLs for HW01–HW05.
-2. Verify prototype Present link using instructor or anonymous access.
-3. Separate HW07 peer trial and three specific observed feedback points.
-4. HW08 consent record, if course requires it.
-5. The preplanned HW04 3-of-4 task success criterion is not yet verified.
-6. GitHub Projects board and URL.
-7. Actual PPTX, HTML demo, image and SVG file uploads to GitHub.
-8. Final instructor sharing permission confirmation.
+## Outstanding or awaiting verification
 
-Figma: https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2
-HW08: https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2
-HW09: https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27
+1. Original exact FigJam URLs for HW01–HW05: [issue #1](https://github.com/kaancicu/MoveMate-UX-UI/issues/1).
+2. A distinct HW07 peer walkthrough and three observational notes: [issue #2](https://github.com/kaancicu/MoveMate-UX-UI/issues/2).
+3. Confirm teacher access to Figma, the private repository and final delivery: [issue #3](https://github.com/kaancicu/MoveMate-UX-UI/issues/3).
+4. Binary PPTX + evidence PNG/SVG files are **not uploaded**; files are available in the local delivery package: [issue #4](https://github.com/kaancicu/MoveMate-UX-UI/issues/4).
+5. GitHub Projects board Todo → In Progress → Done is not yet created: [issue #5](https://github.com/kaancicu/MoveMate-UX-UI/issues/5).
+6. HW08 participant consent record, if needed, has not been supplied.
+7. Preplanned HW04 3-of-4 task-success criterion remains unmeasured.
 
-Do not fabricate tests or confuse the HTML demo with the native Figma submission.
+## Figma
+
+- [Clickable prototype](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=3-2)
+- [HW08 actual responses](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-2)
+- [HW09 revision log](https://www.figma.com/design/IKTqrSCj7HBnln98sveQL2/MoveMate--Homework-06?node-id=9-27)
+
+Do not fabricate participant observations, time logs, consent, or tests. The HTML demonstration does not replace the required native Figma prototype.
