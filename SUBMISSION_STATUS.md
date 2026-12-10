@@ -8,7 +8,7 @@
 - HW07: click-through Figma prototype, with owner-tested error navigation and recovery.
 - HW08: 3/3 self-reported final-screen completion and real brief comments.
 - HW09: three design wording revisions, native Figma button/input variants, semantic color variables, developer handoff and a single-person revised-label retest.
-- HW10: original editable PPTX generated locally; a [complete browser-readable 10-section version](presentation/final/Slide_Deck.md) and [speaking notes](presentation/final/Presentation_Script.md) have been committed.
+- HW10: [editable 10-slide PowerPoint](presentation/final/MoveMate_Final_Presentation_Submission.pptx) is uploaded and verified (93,565 bytes); a [complete browser-readable 10-section version](presentation/final/Slide_Deck.md) and [speaking notes](presentation/final/Presentation_Script.md) are also committed.
 - [Standalone HTML prototype](prototype/MoveMate_Interactive_Prototype.html) committed and viewable as source/download.
 
 ## Outstanding or awaiting verification
