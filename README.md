@@ -21,7 +21,7 @@ MoveMate is a low-fidelity student arrival assistant focused on preparing for a 
 
 ## Weekly coursework
 
-The [homework/](homework/) directory contains week 01–10 READMEs with design links, evidence and known limitations. Week 01–05 links to original FigJam boards still need to be inserted.
+The [homework/](homework/) directory contains week 01–10 READMEs with design links, evidence and known limitations. Original FigJam links for HW01–HW05 are now verified in their respective homework READMEs. Instructor access from another account still needs confirmation.
 
 ## Research and evidence
 
